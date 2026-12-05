@@ -20,22 +20,7 @@
     - [Net signal](Simulation#6-form-the-net-receive-signal)
   - [Outputs](Outputs)
 
-### MRzero Documentation
-
-- [MRzero overview](MRzero-Documentation)
-  - [Inputs](MRzero-Inputs)
-    - [Magnetic field B0](MRzero-Inputs#1-static-magnetic-field-b0)
-    - [Gradients](MRzero-Inputs#2-gradients)
-    - [Sample properties](MRzero-Inputs#3-sample-voxels-and-spins)
-    - [RF and coils](MRzero-Inputs#4-rf-transmit-fields-and-receive-coils)
-    - [Sequence and ADC](MRzero-Inputs#5-sequence-and-adc-schedule)
-  - [Simulation](MRzero-Simulation)
-    - [Preparation](MRzero-Simulation#1-prepare-the-simulation)
-    - [Initialization](MRzero-Simulation#2-initialize-the-simulation-state)
-    - [Sequence and fields](MRzero-Simulation#3-evaluate-the-sequence-and-fields)
-    - [Magnetization evolution](MRzero-Simulation#4-evolve-the-magnetization)
-    - [ADC evaluation](MRzero-Simulation#5-evaluate-magnetization-at-adc-samples)
-    - [Net signal](MRzero-Simulation#6-form-the-net-receive-signal)
+- [MRzero examples and guides](https://github.com/MITMRI/mri_mrzero)
 
 ### Comparison
 

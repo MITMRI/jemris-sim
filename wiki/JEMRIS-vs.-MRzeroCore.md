@@ -6,7 +6,7 @@ ensemble. MRzeroCore evolves Phase Distribution Graph (PDG) states and exposes
 the calculation through PyTorch.
 
 Framework-specific details remain on the [JEMRIS Inputs](Inputs) and
-[MRzeroCore Inputs](MRzero-Inputs) pages. This page is the dedicated comparison.
+[MRzeroCore Inputs](https://github.com/MITMRI/mri_mrzero/blob/main/docs/MRzero-Inputs.md) pages. This page is the dedicated comparison.
 
 ## Detailed comparison
 

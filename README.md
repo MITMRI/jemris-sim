@@ -2,6 +2,9 @@
 
 MRI physics simulation based on [JEMRIS](https://github.com/JEMRIS/jemris), set up for the MIT MRI group.
 
+The [6.4800 scanner simulation](https://github.com/MITMRI/mri_64800_sim/tree/main/sim6480) lives with the magnet model.
+The [MRzero examples and guides](https://github.com/MITMRI/mri_mrzero) have their own repository.
+
 **Pipeline:** field / tissue / sequence inputs → Bloch (CVODE) simulation → coil signal vs time
 
 **Quick links:** [convert Pulseq → XML](#pulseq--jemris-xml-sequence-conversion) · [example output rows](#what-the-numbers-look-like) · [run the EPI example](#run-the-reference-example) · [inputs ↔ outputs](#input--simulation--output-correlated)

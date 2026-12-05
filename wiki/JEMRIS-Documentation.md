@@ -5,7 +5,7 @@ MRI physics simulation based on [JEMRIS](https://github.com/JEMRIS/jemris), set 
 **Pipeline:** field / tissue / sequence inputs → Bloch (CVODE) simulation → coil signal vs time
 
 **Wiki sections:** [Inputs](Inputs) · [Simulation](Simulation) ·
-[Outputs](Outputs) · [MRzero Documentation](MRzero-Documentation) ·
+[Outputs](Outputs) · [MRzero Documentation](https://github.com/MITMRI/mri_mrzero) ·
 [JEMRIS vs. MRzeroCore](JEMRIS-vs.-MRzeroCore)
 
 **On this page:** [convert Pulseq → XML](#pulseq--jemris-xml-sequence-conversion) ·
